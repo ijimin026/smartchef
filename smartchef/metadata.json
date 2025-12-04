@@ -1,0 +1,5 @@
+{
+  "name": "스마트 냉장고 셰프",
+  "description": "남은 재료로 레시피를 추천하고, 요리 이미지를 생성하며, 하루 식단을 계획해주는 AI 냉장고 매니저입니다.",
+  "requestFramePermissions": []
+}
